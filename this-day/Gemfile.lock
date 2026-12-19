@@ -30,7 +30,7 @@ GEM
     erubi (1.13.1)
     jmespath (1.7.0)
     lambda-console-ruby (1.0.0)
-    lamby (6.0.1)
+    lamby (7.0.0)
       lambda-console-ruby
       rack (>= 3.0.0)
     logger (1.7.0)
@@ -86,9 +86,11 @@ PLATFORMS
 
 DEPENDENCIES
   aws-sdk-s3 (~> 1.0)
+  base64
   bundler-audit
   erubi (~> 1.0)
-  lamby (~> 6.0)
+  lamby (~> 7.0)
+  logger
   puma (~> 8.2)
   rack-test (~> 2.0)
   rackup (~> 2.0)
@@ -114,7 +116,7 @@ CHECKSUMS
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   jmespath (1.7.0) sha256=bc157b11bf3fd676b1156d64370f62c65d9d5a9b5dd827360957f42321d76ca7
   lambda-console-ruby (1.0.0) sha256=1a10bf312003df56ad4096e16370a4bb65b57b63366400c4404d84becea724ba
-  lamby (6.0.1) sha256=8543f6d0269ef45f55cd11b1a98d934cef5820fc5d31f563034f32221b88f98f
+  lamby (7.0.0) sha256=d494f52b24eded8201d2c95c9d0b88cd61c5c945eec07d978e9bf94bfd4bc30e
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   nio4r (2.7.5) sha256=6c90168e48fb5f8e768419c93abb94ba2b892a1d0602cb06eef16d8b7df1dca1
   puma (8.2.0) sha256=236da0618bbdfeca3e386cbe62ec186f712ec6f1227a8569a531392dcd9f8fde

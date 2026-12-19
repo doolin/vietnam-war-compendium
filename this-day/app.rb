@@ -2,6 +2,7 @@
 
 # Lambda entry point — handler name: app.handler
 
+require "stringio"
 require "lamby"
 require_relative "lib/this_day/app"
 

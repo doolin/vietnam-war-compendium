@@ -6,7 +6,10 @@ gem "erubi", "~> 1.0"
 gem "sqlite3", "~> 2.0"
 
 group :production do
-  gem "lamby", "~> 6.0"
+  gem "lamby", "~> 7.0"
+  # Lamby requires both, even when the development AWS SDK is excluded.
+  gem "base64"
+  gem "logger"
 end
 
 group :development do
